@@ -1,0 +1,48 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#__next {
+  min-height: 100%;
+}
+
+body {
+  @apply bg-night text-text antialiased;
+  background-image:
+    radial-gradient(circle at top, rgba(45, 212, 191, 0.08), transparent 28%),
+    linear-gradient(180deg, rgba(16, 24, 38, 0.98), rgba(7, 11, 20, 1));
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+  background-size: 100% 64px, 64px 100%;
+  opacity: 0.22;
+}
+
+a {
+  @apply text-inherit no-underline;
+}
+
+button,
+input,
+textarea {
+  @apply outline-none;
+}
+
+.card-surface {
+  @apply rounded-2xl border border-stroke bg-panel/90 shadow-glow backdrop-blur;
+}
+
+select {
+  @apply outline-none;
+}
